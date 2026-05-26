@@ -19,6 +19,7 @@ classifiers = [
     "Topic :: Multimedia :: Sound/Audio :: Speech",
 ]
 dependencies = [
+    "edge-tts>=7.2.8",
     "fastapi>=0.136.1",
     "pydantic>=2.13.4",
     "uvicorn>=0.47.0",
