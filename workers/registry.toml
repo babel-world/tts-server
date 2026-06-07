@@ -1,0 +1,7 @@
+[v2pro]
+source = "huggingface"
+repo_id = "lj1995/GPT-SoVITS"
+path = "huggingface/lj1995/GPT-SoVITS/v2Pro"
+cli = "v2pro"
+description = "GPT-SoVITS v2Pro semantic token extraction (SynthesizerTrn.extract_latent)"
+timeout_sec = 120

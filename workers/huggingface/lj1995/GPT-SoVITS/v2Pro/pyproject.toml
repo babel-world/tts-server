@@ -1,0 +1,23 @@
+[project]
+name = "v2pro"
+version = "0.1.0"
+description = "GPT-SoVITS v2Pro semantic token extraction worker"
+readme = "README.md"
+requires-python = ">=3.10,<3.11"
+dependencies = [
+    "einops",
+    "huggingface-hub",
+    "librosa>=0.11.0",
+    "numpy>=2.2.6",
+    "torch>=2.11.0",
+    "torchaudio>=2.11.0",
+    "tqdm",
+    "x-transformers",
+]
+
+[project.scripts]
+v2pro = "v2pro.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.11.14,<0.12.0"]
+build-backend = "uv_build"
